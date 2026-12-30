@@ -1,0 +1,13 @@
+customer_id,name,email,city,salary,updated_at
+101,Rahul,rahul@gmail.com,Kolkata,30000,2026-12-01 10:00:00
+102,Amit,amit@gmail.com,Delhi,40000,2026-12-02 11:00:00
+103,Priya,priya@gmail.com,Mumbai,35000,2026-12-03 12:00:00
+104,Sneha,sneha@gmail.com,Chennai,45000,2026-12-04 09:30:00
+105,Arjun,arjun@gmail.com,Bangalore,50000,2026-12-05 10:15:00
+106,Neha,neha@gmail.com,Hyderabad,38000,2026-12-06 11:20:00
+107,Rohit,rohit@gmail.com,Pune,42000,2026-12-07 12:30:00
+108,Kavita,kavita@gmail.com,Jaipur,32000,2026-12-08 13:00:00
+109,Ankit,ankit@gmail.com,Noida,48000,2026-12-09 14:00:00
+110,Meera,meera@gmail.com,Kolkata,36000,2026-12-10 15:00:00
+111,Suman,suman@gmail.com,Delhi,41000,2026-12-11 10:30:00
+112,Anjali,anjali@gmail.com,Mumbai,39000,2026-12-12 11:45:00
